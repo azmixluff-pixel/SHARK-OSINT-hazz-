@@ -1,0 +1,1 @@
+pkg install -y curl jq && curl -fsSL https://raw.githubusercontent.com/azmixluff-pixel/SHARK-OSINT-by-hazz/main/shark.sh -o $PREFIX/bin/shark && chmod +x $PREFIX/bin/shark && shark 
